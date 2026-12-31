@@ -1,75 +1,39 @@
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=38&duration=3000&pause=1000&color=00FFC4&center=true&vCenter=true&width=500&height=80&lines=HUN+SOPHEAK;WEB+DEVELOPER;DEVOPS+ENGINEER" alt="Typing SVG" />
-</p>
+# 👋 Hi, I’m Sopheak-HUN
 
+<a href="https://topcontributor.dev/users/Sopheak-HUN">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://topcontributor.dev/users/Sopheak-HUN/cards/neubrutalism.svg?theme=dark">
+    <img alt="@Sopheak-HUN on TopContributor: ranks, contributions, streak and achievements in loud blocks with hard shadows" src="https://topcontributor.dev/users/Sopheak-HUN/cards/neubrutalism.svg?theme=light">
+  </picture>
+</a>
 
+## 🟨 ABOUT ME
 
-<p align="center">
-  <code style="color: #00ffc4; font-size: 1.2rem;"><b>🚀 Web Developer & DevOps Engineer | Phnom Penh, Cambodia 🇰🇭</b></code>
-</p>
+99% AI, 1% Stack Overflow copy-paste.
 
-<p align="center">
-  <a href="https://sopheak.site" target="_blank">
-    <img src="https://img.shields.io/badge/⚡%20PORTFOLIO-sopheak.site-00ffc4?style=for-the-badge&logoColor=black" />
-  </a>
-  <a href="mailto:sopheakhun.dev@gmail.com">
-    <img src="https://img.shields.io/badge/📫%20EMAIL-sopheakhun.dev-ff0055?style=for-the-badge&logoColor=white" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Sopheak6844&label=SYSTEM+ACCESSES&color=00ffc4&style=flat-square" alt="Profile Views" />
-</p>
+- Works at turbotech.com
+- Based in Phnom Penh, Cambodia
+- On GitHub since August 2022
+- Languages: TypeScript, JavaScript
 
 ---
 
-## 🛠️ Tech Stack & Ecosystem
+## 🟥 ACHIEVEMENTS
 
-<table width="100%" align="center" style="border-collapse: collapse; border: none;">
-  <tr style="border: none; background: none;">
-    <td width="50%" valign="top" style="border: none;">
-      <h3 align="left" style="color: #00ffc4; border-bottom: 1px solid #333; padding-bottom: 5px;">💻 Software Engineering</h3>
-      <p align="left">
-        <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-        <img src="https://img.shields.io/badge/Nuxt_3-00DC82?style=for-the-badge&logo=nuxtdotjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/Vue_3-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-        <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-        <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-      </p>
-    </td>
-    <td width="50%" valign="top" style="border: none;">
-      <h3 align="left" style="color: #ff0055; border-bottom: 1px solid #333; padding-bottom: 5px;">☁️ DevOps & Infrastructure</h3>
-      <p align="left">
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-        <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
-        <img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" />
-        <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />
-        <img src="https://img.shields.io/badge/GitLab_CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" />
-        <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" />
-        <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-      </p>
-    </td>
-  </tr>
-</table>
+- 🥉 **1K contributions**: 1,314 in total
+- 🥈 **5 years active**: 5 years so far
 
 ---
 
-## ⚙️ Core Architecture Pipeline
+## 🟦 TOP REPOSITORIES
 
-```mermaid
-graph TD
-    A[Nuxt 3 / Vue 3 Client] -->|REST API| B(Laravel Core Engine)
-    subgraph Containerization
-    B -->|Dockerize| C(Docker / Compose)
-    end
-    subgraph Orchestration
-    C -->|Deploy| D(Kubernetes Clusters)
-    E[GitLab CI / Jenkins] -->|GitOps| D
-    end
-    style A fill:#00dc82,stroke:#333,stroke-width:2px,color:#000
-    style B fill:#ff2d20,stroke:#333,stroke-width:2px,color:#fff
-    style C fill:#2496ed,stroke:#333,stroke-width:2px,color:#fff
-    style D fill:#326ce5,stroke:#333,stroke-width:2px,color:#fff
-    style E fill:#7b42bc,stroke:#333,stroke-width:2px,color:#fff
+- [**number2word**](https://github.com/Sopheak-HUN/number2word): Convert numbers to words in 17 languages - zero-dependency TypeScript library with real grammar rules (forty-two, quarante-deux, 四十二, សែសិបពីរ) · ★ 1 · TypeScript
+- [**PAMP-Server**](https://github.com/Sopheak-HUN/PAMP-Server): Portable dev stack control panel for Windows — install, switch and run PHP, Node.js, Python, Java, .NET, MySQL, PostgreSQL, Nginx & Redis from one window. Open source, bilingual (EN/ខ្មែរ). · ★ 1 · JavaScript
+- [**phpilot**](https://github.com/Sopheak-HUN/phpilot): Free, open source PHP and Laravel code intelligence for VS Code · ★ 0 · TypeScript
+- [**omarcapslock**](https://github.com/Sopheak-HUN/omarcapslock) · ★ 0 · JavaScript
+
+---
+
+## 🟩 CONTACT
+
+[GitHub](https://github.com/Sopheak-HUN) · [Website](https://sopheak.dev/) · [LinkedIn](https://www.linkedin.com/in/sopheak-hun/) · [X](https://x.com/Sopheak404) · [Bluesky](https://bsky.app/profile/sopheak-dev.bsky.social)
